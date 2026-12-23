@@ -1,10 +1,10 @@
 {
-    "version": "0.0.1.1",
+    "version": "0.0.1.2",
     "description": "Unofficial UnhobbleX build with a command line that sets up all supported PhysX games",
     "homepage": "https://github.com/kalishxern/UnhobbleX",
     "license": "MIT",
-    "url": "https://github.com/kalishxern/UnhobbleX/releases/download/unofficial-0.0.1.1/UnhobbleX-0.0.1.1-unofficial-windows.zip",
-    "hash": "37cefaf65b5e0f93a27a3c6065e3f9e18fffebf48d079eed4d18fe35e4383b3e",
+    "url": "https://github.com/kalishxern/UnhobbleX/releases/download/unofficial-0.0.1.2/UnhobbleX-0.0.1.2-unofficial-windows.zip",
+    "hash": "f6950a313cc9820633c5b67d53cd5177cc09d6a1ffb8c8921c09260e03498b0e",
     "persist": "UnhobbleX-data",
     "shortcuts": [
         ["UnhobbleX.exe", "UnhobbleX"]
