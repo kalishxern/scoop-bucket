@@ -4,7 +4,7 @@
     "homepage": "https://github.com/kalishxern/UnhobbleX",
     "license": "MIT",
     "url": "https://github.com/kalishxern/UnhobbleX/releases/download/unofficial-0.0.1.2/UnhobbleX-0.0.1.2-unofficial-windows.zip",
-    "hash": "f6950a313cc9820633c5b67d53cd5177cc09d6a1ffb8c8921c09260e03498b0e",
+    "hash": "07008dc4de444cda8acc955323691a6002f5d05d09e43075c63632f514e23dcc",
     "persist": "UnhobbleX-data",
     "shortcuts": [
         ["UnhobbleX.exe", "UnhobbleX"]
